@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ติดต่อ | Portfolio พิชญาณี มีศรีสม</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body data-page="contact" class="bg-slate-50 text-slate-800">
+  <div id="nav"></div>
+
+  <main class="max-w-6xl mx-auto px-5 py-12">
+    <h1 class="text-3xl md:text-4xl font-semibold text-blue-950">ติดต่อ</h1>
+
+    <div class="mt-8 grid md:grid-cols-2 gap-8">
+      <section class="bg-white rounded-xl shadow p-6">
+        <h2 class="text-xl font-semibold text-blue-900">ช่องทางการติดต่อ</h2>
+        <!-- แก้ไขข้อมูลติดต่อเป็นของจริงได้ที่รายการด้านล่าง -->
+        <ul class="mt-4 space-y-3 text-slate-700">
+          <li><span class="font-medium text-blue-950">อีเมล:</span> pichayanee.m@example.com</li>
+          <li><span class="font-medium text-blue-950">โทรศัพท์:</span> 08x-xxx-xxxx</li>
+          <li><span class="font-medium text-blue-950">Line:</span> @pichayanee</li>
+          <li><span class="font-medium text-blue-950">Instagram:</span> @pichayanee.m</li>
+        </ul>
+        <div class="mt-6 flex items-center gap-4">
+          <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qrcode.jpg -->
+          <img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&w=800&q=80"
+               alt="QR Code" class="w-32 h-32 object-cover rounded-lg border">
+          <p class="text-sm text-slate-500">สแกน QR Code เพื่อเพิ่มเพื่อนใน Line</p>
+        </div>
+      </section>
+
+      <section class="bg-white rounded-xl shadow p-6">
+        <h2 class="text-xl font-semibold text-blue-900">ส่งข้อความถึงฉัน</h2>
+        <form id="contactForm" class="mt-4 space-y-4">
+          <div>
+            <label for="name" class="block text-sm font-medium mb-1">ชื่อ</label>
+            <input id="name" type="text" required class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-800">
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium mb-1">อีเมล</label>
+            <input id="email" type="email" required class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-800">
+          </div>
+          <div>
+            <label for="msg" class="block text-sm font-medium mb-1">ข้อความ</label>
+            <textarea id="msg" rows="5" required class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-800"></textarea>
+          </div>
+          <button type="submit" class="bg-blue-900 text-white px-6 py-2.5 rounded-lg hover:bg-blue-800">ส่งข้อความ</button>
+          <p id="formMsg" class="text-sm text-green-700" role="status"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <div id="foot"></div>
+  <script src="main.js"></script>
+</body>
+</html>

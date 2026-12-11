@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ผลงานและโครงงาน | Portfolio พิชญาณี มีศรีสม</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body data-page="projects" class="bg-slate-50 text-slate-800">
+  <div id="nav"></div>
+
+  <main class="max-w-6xl mx-auto px-5 py-12">
+    <h1 class="text-3xl md:text-4xl font-semibold text-blue-950">ผลงานและโครงงาน</h1>
+
+    <div class="mt-6 flex flex-wrap gap-2 text-sm">
+      <button data-f="all" class="px-5 py-2 rounded-full border border-blue-900 bg-blue-900 text-white">ทั้งหมด</button>
+      <button data-f="academic" class="px-5 py-2 rounded-full border border-blue-900 bg-white text-blue-900">วิชาการ</button>
+      <button data-f="creative" class="px-5 py-2 rounded-full border border-blue-900 bg-white text-blue-900">กิจกรรม/สร้างสรรค์</button>
+    </div>
+
+    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+      <article data-c="academic" class="bg-white rounded-xl overflow-hidden shadow flex flex-col">
+        <!-- เปลี่ยนเป็นภาพผลงานที่ 1: images/project1.jpg -->
+        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="โครงงานวิทยาศาสตร์" class="aspect-video w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h2 class="font-semibold text-blue-950">น้ำยาล้างจานจากเปลือกส้ม</h2>
+          <p class="text-sm text-slate-600 mt-2 flex-1">โครงงานวิทยาศาสตร์ ม.5 รางวัลเหรียญทองระดับโรงเรียน</p>
+          <button data-modal data-title="น้ำยาล้างจานจากเปลือกส้ม" data-tag="วิชาการ | โครงงานวิทยาศาสตร์ | ปี 2568"
+            data-img="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80"
+            data-desc="ทดลองสกัดน้ำมันหอมระเหยจากเปลือกส้มเพื่อทำน้ำยาล้างจานที่ย่อยสลายได้ เปรียบเทียบประสิทธิภาพกับน้ำยาทั่วไปใน 3 สูตร ผลคือสูตรที่ 2 ขจัดคราบมันได้ใกล้เคียงน้ำยาในท้องตลาด (ข้อความตัวอย่าง)"
+            class="mt-4 text-sm bg-blue-900 text-white rounded-lg py-2 hover:bg-blue-800">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article data-c="academic" class="bg-white rounded-xl overflow-hidden shadow flex flex-col">
+        <!-- เปลี่ยนเป็นภาพผลงานที่ 2: images/project2.jpg -->
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="เว็บแอป" class="aspect-video w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h2 class="font-semibold text-blue-950">เว็บแอปจัดตารางอ่านหนังสือ</h2>
+          <p class="text-sm text-slate-600 mt-2 flex-1">พัฒนาด้วย HTML, CSS, JavaScript มีเพื่อนใช้งานจริง 40 คน</p>
+          <button data-modal data-title="เว็บแอปจัดตารางอ่านหนังสือ" data-tag="วิชาการ | การเขียนโปรแกรม | ปี 2568"
+            data-img="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80"
+            data-desc="เว็บแอปที่ให้ผู้ใช้ใส่วิชาและวันสอบ แล้วระบบจัดตารางอ่านหนังสือรายวันให้อัตโนมัติ ผู้พัฒนาออกแบบหน้าจอ เขียนโค้ด และเก็บแบบสอบถามความพึงพอใจจากผู้ใช้ (ข้อความตัวอย่าง)"
+            class="mt-4 text-sm bg-blue-900 text-white rounded-lg py-2 hover:bg-blue-800">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article data-c="academic" class="bg-white rounded-xl overflow-hidden shadow flex flex-col">
+        <!-- เปลี่ยนเป็นภาพผลงานที่ 3: images/project3.jpg -->
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="งานวิจัย" class="aspect-video w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h2 class="font-semibold text-blue-950">งานวิจัย IS เรื่องการจัดการขยะในโรงเรียน</h2>
+          <p class="text-sm text-slate-600 mt-2 flex-1">การศึกษาค้นคว้าอิสระ (IS) ตามหลักสูตร ม.5</p>
+          <button data-modal data-title="งานวิจัย IS เรื่องการจัดการขยะในโรงเรียน" data-tag="วิชาการ | การศึกษาค้นคว้าอิสระ | ปี 2567"
+            data-img="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80"
+            data-desc="สำรวจปริมาณขยะรายวันของนักเรียน 300 คน วิเคราะห์ข้อมูลด้วยสถิติเบื้องต้น และเสนอแนวทางลดขยะพลาสติก ผลงานได้รับคะแนนระดับดีเยี่ยม (ข้อความตัวอย่าง)"
+            class="mt-4 text-sm bg-blue-900 text-white rounded-lg py-2 hover:bg-blue-800">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article data-c="creative" class="bg-white rounded-xl overflow-hidden shadow flex flex-col">
+        <!-- เปลี่ยนเป็นภาพผลงานที่ 4: images/project4.jpg -->
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมทีม" class="aspect-video w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h2 class="font-semibold text-blue-950">งานกีฬาสี ฝ่ายออกแบบสื่อ</h2>
+          <p class="text-sm text-slate-600 mt-2 flex-1">นำทีม 12 คนออกแบบป้ายและสื่อประชาสัมพันธ์</p>
+          <button data-modal data-title="งานกีฬาสี ฝ่ายออกแบบสื่อ" data-tag="กิจกรรม/สร้างสรรค์ | งานโรงเรียน | ปี 2567"
+            data-img="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=80"
+            data-desc="รับหน้าที่หัวหน้าฝ่ายออกแบบสื่อ วางแผนงาน แบ่งหน้าที่สมาชิก และผลิตป้ายคอสตูมกับโปสเตอร์ทั้งหมดภายใน 3 สัปดาห์ (ข้อความตัวอย่าง)"
+            class="mt-4 text-sm bg-blue-900 text-white rounded-lg py-2 hover:bg-blue-800">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article data-c="creative" class="bg-white rounded-xl overflow-hidden shadow flex flex-col">
+        <!-- เปลี่ยนเป็นภาพผลงานที่ 5: images/project5.jpg -->
+        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="จิตอาสา" class="aspect-video w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h2 class="font-semibold text-blue-950">โครงการจิตอาสาสอนน้อง</h2>
+          <p class="text-sm text-slate-600 mt-2 flex-1">สอนคณิตศาสตร์พื้นฐานให้เด็กประถมในชุมชน</p>
+          <button data-modal data-title="โครงการจิตอาสาสอนน้อง" data-tag="กิจกรรม/สร้างสรรค์ | จิตอาสา | ปี 2568"
+            data-img="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80"
+            data-desc="ริเริ่มโครงการร่วมกับเพื่อน 8 คน จัดสอนทุกวันเสาร์ รวม 10 ครั้ง มีน้องเข้าร่วม 25 คน และทำสื่อการสอนเป็นแบบฝึกหัดสนุก ๆ (ข้อความตัวอย่าง)"
+            class="mt-4 text-sm bg-blue-900 text-white rounded-lg py-2 hover:bg-blue-800">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article data-c="creative" class="bg-white rounded-xl overflow-hidden shadow flex flex-col">
+        <!-- เปลี่ยนเป็นภาพผลงานที่ 6: images/project6.jpg -->
+        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=800&q=80" alt="การนำเสนอ" class="aspect-video w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h2 class="font-semibold text-blue-950">การนำเสนอผลงานในงานนิทรรศการวิชาการ</h2>
+          <p class="text-sm text-slate-600 mt-2 flex-1">ตัวแทนโรงเรียนนำเสนอโครงงานต่อคณะกรรมการ</p>
+          <button data-modal data-title="การนำเสนอผลงานในงานนิทรรศการวิชาการ" data-tag="กิจกรรม/สร้างสรรค์ | การนำเสนอ | ปี 2568"
+            data-img="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=800&q=80"
+            data-desc="ได้รับคัดเลือกเป็นตัวแทนโรงเรียนนำเสนอโครงงานวิทยาศาสตร์ ฝึกพูดต่อหน้าผู้ชม ตอบคำถามกรรมการ และออกแบบบูธนิทรรศการ (ข้อความตัวอย่าง)"
+            class="mt-4 text-sm bg-blue-900 text-white rounded-lg py-2 hover:bg-blue-800">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <div id="foot"></div>
+  <script src="main.js"></script>
+</body>
+</html>
